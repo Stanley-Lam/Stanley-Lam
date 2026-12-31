@@ -2,20 +2,40 @@ project:
   type: website
 
 website:
-  title: "Portfolio"
+  title: "Stanley Lam"
+  #favicon: ""
+  
   navbar:
+    background: "#23352F"
+    foreground: "#FFFFFF"
+    pinned: true
+    
     left:
       - href: index.qmd
         text: Home
-      - about.qmd
+      - href: about.qmd
+        text: About Me
+      - href: experiences.qmd
+        text: Experiences
+    #  - href: projects.qmd
+    #    text: Projects
+    #  - href: resume.qmd
+    #    text: Resume
+        
+    right:
+      - icon: github
+        href: https://github.com/Stanley-Lam
+          
+  page-footer:
+    left: "@ Stanley Lam"
+    right:
+      - icon: github
+        href: https://github.com/Stanley-Lam
 
 format:
   html:
-    theme:
-      - cosmo
-      - brand
+    theme: flatly
     css: styles.css
-    toc: true
+    toc: false
 
 editor: visual
-

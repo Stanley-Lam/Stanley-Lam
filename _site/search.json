@@ -1,0 +1,23 @@
+[
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Hi, I’m Stanley!",
+    "section": "",
+    "text": "Wecome to my personal website!\nI am a senior at California Polytechnic State University, San Luis Obispo, majoring in Statistics and minoring in Data Science\nI enjoy exploring data, discovering meaningful patterns, and using what I learn to solve real-wrold problems.\nI created this website as a place to share a little about who I am, reflect on my experiences, and showcase some of the porjects I have worked on throughout my journey."
+  },
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "About",
+    "section": "",
+    "text": "About this site\n\n1 + 1\n\n[1] 2"
+  },
+  {
+    "objectID": "experiences.html",
+    "href": "experiences.html",
+    "title": "Experiences",
+    "section": "",
+    "text": "TBD"
+  }
+]

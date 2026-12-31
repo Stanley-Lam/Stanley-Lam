@@ -1,11 +1,22 @@
 ---
-title: "Portfolio"
+title: "Hi, I'm Stanley!"
+subtitle: "Statistics | Data Science"
+about:
+  template: jolla
+  #image: images/profile.jpg
+  #image-shape: round
+  #image-width: 15em
+  links:
+    - icon: github
+      text: Github
+      href: https://github.com/Stanley-Lam
+
 ---
 
-This is a Quarto website.
+Wecome to my personal website!
 
-To learn more about Quarto websites visit <https://quarto.org/docs/websites>.
+I am a senior at California Polytechnic State University, San Luis Obispo, majoring in Statistics and minoring in Data Science
 
-```{r}
-1 + 1
-```
+I enjoy exploring data, discovering meaningful patterns, and using what I learn to solve real-wrold problems.
+
+I created this website as a place to share a little about who I am, reflect on my experiences, and showcase some of the porjects I have worked on throughout my journey.
