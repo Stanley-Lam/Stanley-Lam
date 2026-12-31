@@ -1,9 +1,6 @@
 ---
-title: "About"
+title: "About Me"
 ---
 
-About this site
+TBD
 
-```{r}
-1 + 1
-```
