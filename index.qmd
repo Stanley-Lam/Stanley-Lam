@@ -1,6 +1,6 @@
 ---
 title: "Hi, I'm Stanley!"
-subtitle: "Statistics | Data Science"
+subtitle: "Statistics | Data Science | Healthcare"
 about:
   template: jolla
   #image: images/profile.jpg
@@ -20,3 +20,5 @@ I am a senior at California Polytechnic State University, San Luis Obispo, major
 I enjoy exploring data, discovering meaningful patterns, and using what I learn to solve real-wrold problems.
 
 I created this website as a place to share a little about who I am, reflect on my experiences, and showcase some of the porjects I have worked on throughout my journey.
+
+Last Updated: 12/21/26

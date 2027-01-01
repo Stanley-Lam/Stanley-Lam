@@ -3,7 +3,7 @@ project:
 
 website:
   title: "Stanley Lam"
-  #favicon: ""
+  favicon: "images/bird.png"
   
   navbar:
     background: "#23352F"
@@ -17,10 +17,10 @@ website:
         text: About Me
       - href: experiences.qmd
         text: Experiences
-    #  - href: projects.qmd
-    #    text: Projects
-    #  - href: resume.qmd
-    #    text: Resume
+      - href: projects.qmd
+        text: Projects
+      - href: resume.qmd
+        text: Resume
         
     right:
       - icon: github
