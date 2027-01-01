@@ -6,8 +6,8 @@ website:
   favicon: "images/bird.png"
   
   navbar:
-    background: "#23352F"
-    foreground: "#FFFFFF"
+    background: "#3F80A1"
+    foreground: "#E8E8E8"
     pinned: true
     
     left:

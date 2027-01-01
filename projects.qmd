@@ -1,5 +1,11 @@
 ---
-title: "Projects"
+title: "My Projects"
 ---
 
-TBD
+A collection of academic and personal projects that reflect my interests in statistics, data science and technology.
+
+## Featured projects
+
+## Academic projects
+
+## Personal projects

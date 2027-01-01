@@ -2,4 +2,4 @@
 title: "Resume"
 ---
 
-TBD
+A summary of my education, professional experience, technical skills, and accomplishments.

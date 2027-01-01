@@ -2,4 +2,10 @@
 title: "About Me"
 ---
 
-Stanley Lam
+## My background
+
+## My academic journey
+
+## Outside of school
+
+## Looking ahead
