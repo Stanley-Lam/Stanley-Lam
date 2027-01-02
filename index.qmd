@@ -1,17 +1,27 @@
 ---
-title: "Hi, I'm Stanley!"
+title: "Stanley Lam"
 subtitle: "Statistics | Data Science | Healthcare"
+image: images/placeholder.png
+
 about:
-  template: jolla
-  #image: images/profile.jpg
-  #image-shape: round
-  #image-width: 15em
+  template: trestles
+  image-shape: rounded
+  image-width: 18em
   links:
+    - icon: linkedIn
+      text: LinkedIn
+      href: https://linkedin.com/in/stanleylam0
     - icon: github
       text: Github
       href: https://github.com/Stanley-Lam
-
+    - icon: envelope
+      text: email
+      href: "#"
+      
+toc: false
 ---
+
+## Bio
 
 Wecome to my personal website!
 
@@ -20,5 +30,14 @@ I am a senior at California Polytechnic State University, San Luis Obispo, major
 I enjoy exploring data, discovering meaningful patterns, and using what I learn to solve real-world problems.
 
 I created this website as a place to share a little about who I am, reflect on my experiences, and showcase some of the porjects I have worked on throughout my journey.
+
+## Selected Experiences
+
+Asian Health Services | Internship | 2026
+
+DataFest | Academic Event | 2026
+
+The Swig Company | Internship | 2025
+
 
 Last Updated: 01/01/27

@@ -1,9 +1,158 @@
 ---
 title: "Experiences"
+page-layout: full
+toc: false
 ---
 
-A collection of my professional experiences, the people I have worked with, and the lessons I have learned along the way.
+::: {.experience-intro}
+A collection of my experiences, memories, and reflections.
+:::
 
-## Internships
+::::: {.experience-section}
 
-## Other exeriences
+::: {.experience-header}
+## Asian Health Services [| Internship | 2026]{.experience-meta}
+::: 
+
+::::: {.experience-row}
+
+:::: {.experience-images}
+
+::: {.photo-placeholder .main-photo}
+Main Image
+:::
+
+:::: {.photo-grid}
+
+::: {.photo-placeholder}
+Image 2
+:::
+
+::: {.photo-placeholder}
+Image 3
+:::
+
+::::
+::::
+
+:::: {.experience-text}
+
+### Experience 
+
+Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+Sed do eiusmod tempor incididunt ut labore et dolore magna
+aliqua. Ut enim ad minim veniam, quis nostrud exercitation
+ullamco laboris nisi ut aliquip ex ea commodo consequat.
+
+### Reflection
+
+Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+Sed do eiusmod tempor incididunt ut labore et dolore magna
+aliqua. Ut enim ad minim veniam, quis nostrud exercitation
+ullamco laboris nisi ut aliquip ex ea commodo consequat.
+
+[Learn more](#)
+
+::::
+:::::
+::::::
+
+
+::::: {.experience-section}
+
+::: {.experience-header}
+## The Swig Company [| Internship | 2025]{.experience-meta}
+::: 
+
+::::: {.experience-row .reverse}
+
+:::: {.experience-images}
+
+::: {.photo-placeholder .main-photo}
+Main Image
+:::
+
+:::: {.photo-grid}
+
+::: {.photo-placeholder}
+Image 2
+:::
+
+::: {.photo-placeholder}
+Image 3
+:::
+
+::::
+::::
+
+:::: {.experience-text}
+
+### Experience 
+
+Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+Sed do eiusmod tempor incididunt ut labore et dolore magna
+aliqua. Ut enim ad minim veniam, quis nostrud exercitation
+ullamco laboris nisi ut aliquip ex ea commodo consequat.
+
+### Reflection
+
+Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+Sed do eiusmod tempor incididunt ut labore et dolore magna
+aliqua. Ut enim ad minim veniam, quis nostrud exercitation
+ullamco laboris nisi ut aliquip ex ea commodo consequat.
+
+[Learn more](#)
+
+::::
+:::::
+::::::
+
+
+::::: {.experience-section}
+
+::: {.experience-header}
+## Heart in Motion [| Volunteering | 2019 - 2022]{.experience-meta}
+::: 
+
+::::: {.experience-row}
+
+:::: {.experience-images}
+
+::: {.photo-placeholder .main-photo}
+Main Image
+:::
+
+:::: {.photo-grid}
+
+::: {.photo-placeholder}
+Image 2
+:::
+
+::: {.photo-placeholder}
+Image 3
+:::
+
+::::
+::::
+
+:::: {.experience-text}
+
+### Experience 
+
+Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+Sed do eiusmod tempor incididunt ut labore et dolore magna
+aliqua. Ut enim ad minim veniam, quis nostrud exercitation
+ullamco laboris nisi ut aliquip ex ea commodo consequat.
+
+### Reflection
+
+Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+Sed do eiusmod tempor incididunt ut labore et dolore magna
+aliqua. Ut enim ad minim veniam, quis nostrud exercitation
+ullamco laboris nisi ut aliquip ex ea commodo consequat.
+
+[Learn more](#)
+
+::::
+:::::
+::::::

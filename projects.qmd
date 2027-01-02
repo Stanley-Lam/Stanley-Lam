@@ -6,6 +6,10 @@ A collection of academic and personal projects that reflect my interests in stat
 
 ## Featured projects
 
+### DataFest
+
 ## Academic projects
+
+### AI/ML projects
 
 ## Personal projects
