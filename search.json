@@ -9,9 +9,37 @@
   {
     "objectID": "index.html",
     "href": "index.html",
-    "title": "Hi, I’m Stanley!",
+    "title": "Stanley Lam",
     "section": "",
-    "text": "Wecome to my personal website!\nI am a senior at California Polytechnic State University, San Luis Obispo, majoring in Statistics and minoring in Data Science\nI enjoy exploring data, discovering meaningful patterns, and using what I learn to solve real-world problems.\nI created this website as a place to share a little about who I am, reflect on my experiences, and showcase some of the porjects I have worked on throughout my journey.\nLast Updated: 01/01/27"
+    "text": "Wecome to my personal website!\nI am a senior at California Polytechnic State University, San Luis Obispo, majoring in Statistics and minoring in Data Science\nI enjoy exploring data, discovering meaningful patterns, and using what I learn to solve real-world problems.\nI created this website as a place to share a little about who I am, reflect on my experiences, and showcase some of the porjects I have worked on throughout my journey."
+  },
+  {
+    "objectID": "index.html#bio",
+    "href": "index.html#bio",
+    "title": "Stanley Lam",
+    "section": "",
+    "text": "Wecome to my personal website!\nI am a senior at California Polytechnic State University, San Luis Obispo, majoring in Statistics and minoring in Data Science\nI enjoy exploring data, discovering meaningful patterns, and using what I learn to solve real-world problems.\nI created this website as a place to share a little about who I am, reflect on my experiences, and showcase some of the porjects I have worked on throughout my journey."
+  },
+  {
+    "objectID": "index.html#selected-experiences",
+    "href": "index.html#selected-experiences",
+    "title": "Stanley Lam",
+    "section": "Selected Experiences",
+    "text": "Selected Experiences\nAsian Health Services | Internship | 2026\nDataFest | Academic Event | 2026\nThe Swig Company | Internship | 2025\nLast Updated: 01/01/27"
+  },
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "About Me",
+    "section": "",
+    "text": "I am born and raised in San Francisco."
+  },
+  {
+    "objectID": "about.html#my-background",
+    "href": "about.html#my-background",
+    "title": "About Me",
+    "section": "",
+    "text": "I am born and raised in San Francisco."
   },
   {
     "objectID": "about.html#my-academic-journey",
@@ -25,7 +53,7 @@
     "href": "about.html#outside-of-school",
     "title": "About Me",
     "section": "Outside of school",
-    "text": "Outside of school"
+    "text": "Outside of school\nI enjoy watching Chinese dramas, play videos games and table tennis in my free time."
   },
   {
     "objectID": "about.html#looking-ahead",
@@ -39,21 +67,28 @@
     "href": "experiences.html",
     "title": "Experiences",
     "section": "",
-    "text": "A collection of my professional experiences, the people I have worked with, and the lessons I have learned along the way."
+    "text": "A collection of my experiences, memories, and reflections."
   },
   {
-    "objectID": "experiences.html#internships",
-    "href": "experiences.html#internships",
+    "objectID": "experiences.html#asian-health-services-internship-2026",
+    "href": "experiences.html#asian-health-services-internship-2026",
     "title": "Experiences",
-    "section": "Internships",
-    "text": "Internships"
+    "section": "Asian Health Services | Internship | 2026",
+    "text": "Asian Health Services | Internship | 2026"
   },
   {
-    "objectID": "experiences.html#other-exeriences",
-    "href": "experiences.html#other-exeriences",
+    "objectID": "experiences.html#the-swig-company-internship-2025",
+    "href": "experiences.html#the-swig-company-internship-2025",
     "title": "Experiences",
-    "section": "Other exeriences",
-    "text": "Other exeriences"
+    "section": "The Swig Company | Internship | 2025",
+    "text": "The Swig Company | Internship | 2025"
+  },
+  {
+    "objectID": "experiences.html#heart-in-motion-volunteering-2019---2022",
+    "href": "experiences.html#heart-in-motion-volunteering-2019---2022",
+    "title": "Experiences",
+    "section": "Heart in Motion | Volunteering | 2019 - 2022",
+    "text": "Heart in Motion | Volunteering | 2019 - 2022"
   },
   {
     "objectID": "projects.html",
@@ -67,14 +102,14 @@
     "href": "projects.html#featured-projects",
     "title": "My Projects",
     "section": "Featured projects",
-    "text": "Featured projects"
+    "text": "Featured projects\n\nDataFest"
   },
   {
     "objectID": "projects.html#academic-projects",
     "href": "projects.html#academic-projects",
     "title": "My Projects",
     "section": "Academic projects",
-    "text": "Academic projects"
+    "text": "Academic projects\n\nAI/ML projects"
   },
   {
     "objectID": "projects.html#personal-projects",

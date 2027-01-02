@@ -44,3 +44,220 @@ a {
   font-size: 0.9rem;
   background: #E8E8E8;
 }
+
+/* =========================
+   Homepage - Trestles
+   ========================= */
+   
+/* Overall Layout */
+.quarto-about-trestle {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding-top: 2.5rem;
+  padding-bottom: 3rem;
+}
+
+/* Profile Section */
+.quarto-about-trestles .about-entity {
+  padding-right: 2rem;
+}
+
+/* Profile Picture */
+.quarto-about-trestles .about-image {
+  border-radius: 12px;
+  object-fit: cover;
+}
+
+/* Name */
+.quarto-about-trestles .title {
+  font-size: 2rem;
+  font-weight: 600;
+}
+
+/* Social Links */
+.quarto-about-trestles .about-links {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  width: 100%;
+}
+
+/* Individual Links */
+.quarto-about-trestles .about-link {
+  width: 100%;
+  padding: 8px 16px;
+  border-radius: 5px;
+  text-align: center;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+/* Social Link Hover */
+.quarto-about-trestles .about-link:hover {
+  background-color: #23352F;
+  color: white;
+  border-color: #23352F;
+}
+
+/* Bio & Item Section */
+.quarto-about-trestles .about-contents {
+  padding-left: 2rem;
+}
+
+/* Section Heading */
+.quarto-about-trestles h2 {
+  font-size: 1.8rem;
+  font-weight: 600;
+  margin-top: 1.4rem;
+  margin-bottom: 1rem;
+}
+
+/* Selected Item Heading */
+.quarto-about-trestles h4 {
+  font-size: 1.15rem;
+  font-weight: 600;
+  margin-top: 1.5rem;
+}
+
+/* Paragraph styling */
+.quarto-about-trestles p {
+  line-height: 1.8;
+  margin-bottom: 1rem;
+}
+
+/* Mobile Layout */
+@media (max-width: 768px) {
+  .quarto-about-trestles .about-entity {
+    padding-right: 0;
+  }
+  .quarto-about-trestles .about-contents {
+    padding-left: 0;
+  }
+}
+
+/* =========================
+   Experiences - Personal Style
+   ========================= */
+
+/* Page introduction */
+.experience-intro {
+  text-align: center;
+  margin: 0 auto 40px;
+  max-width: 750px;
+  opacity: 0.8;
+}
+
+/* Individual experience section */
+.experience-section {
+  max-width: 1150px;
+  margin: 0 auto;
+  padding: 45px 20px;
+  border-top: 1px solid rgba(128, 128, 128, 0.3);
+}
+
+/* Section title */
+.experience-header {
+  text-align: center;
+  margin-bottom: 35px;
+}
+
+.experience-header h2 {
+  font-size: 1.6rem;
+  font-weight: 600;
+  border-bottom: none;
+  padding-bottom: 0;
+  margin: 0;
+  line-height: 1.5;
+}
+
+/* Experience type and year */
+.experience-meta {
+  font-size: 1rem;
+  font-weight: 400;
+  opacity: 0.7;
+}
+
+/* Two-column layout */
+.experience-row {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 50px;
+}
+
+/* Reverse alternating sections */
+.experience-row.reverse {
+  flex-direction: row-reverse;
+}
+
+/* Image portion */
+.experience-images {
+  flex: 1;
+  min-width: 0;
+}
+
+/* Paragraph portion */
+.experience-text {
+  flex: 1;
+  min-width: 0;
+  line-height: 1.8;
+}
+
+.experience-text h3 {
+  font-size: 1.3rem;
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+
+/* Placeholder images */
+.photo-placeholder {
+  background-color: #D1D5D3;
+  color: #7A857D;
+  border-radius: 8px;
+  aspect-ratio: 16 / 10;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.photo-placeholder p {
+  margin: 0;
+}
+
+/* Main photograph */
+.main-photo {
+  margin-bottom: 12px;
+}
+
+/* Smaller photographs */
+.photo-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+/* Actual photographs */
+.experience-images img {
+  width: 100%;
+  border-radius: 8px;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+  display: block;
+}
+
+/* Mobile layout */
+@media (max-width: 768px) {
+  .experience-row,
+  .experience-row.reverse {
+    flex-direction: column;
+    gap: 25px;
+  }
+
+  .experience-images,
+  .experience-text {
+    width: 100%;
+  }
+
+  .experience-section {
+    padding: 30px 15px;
+  }
+}
